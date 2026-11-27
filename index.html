@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jenn Thom</title>
+<meta name="description" content="Jenn Thom leads engineering for AI safety research at FAR AI, and builds the teams and systems that get it adopted.">
+<meta property="og:title" content="Jenn Thom">
+<meta property="og:description" content="I lead engineering for AI safety research, and build the teams and systems that get it adopted.">
+<meta property="og:image" content="https://jennthom.com/images/jenn.jpg">
+<meta property="og:url" content="https://jennthom.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#141414">
+<link rel="preload" href="fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/literata-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'EB Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/eb-garamond-latin-400-italic.woff2) format('woff2'); }
+  @font-face { font-family: 'EB Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/eb-garamond-latin-500-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Literata'; font-style: normal; font-weight: 200 900; font-display: swap; src: url(fonts/literata-latin-opsz-normal.woff2) format('woff2-variations'); }
+  @font-face { font-family: 'Literata'; font-style: italic; font-weight: 200 900; font-display: swap; src: url(fonts/literata-latin-opsz-italic.woff2) format('woff2-variations'); }
+  @font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/public-sans-latin-400-normal.woff2) format('woff2'); }
+  @font-face { font-family: 'Public Sans'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/public-sans-latin-600-normal.woff2) format('woff2'); }
+  :root {
+    --bg: #141414;
+    --text: #ECEAE6;
+    --text-soft: #C9C5BF;
+    --muted: #9A958E;
+    --rule: #2E2E2E;
+    --accent: #E08A7E;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Literata', Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  h1 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+
+  .page { max-width: 760px; margin: 0 auto; padding: 40px 24px 96px; }
+
+  header {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+    gap: 16px; padding-bottom: clamp(48px, 8vw, 96px);
+  }
+  .name {
+    font-family: 'EB Garamond', Georgia, serif; font-weight: 500;
+    font-size: clamp(26px, 4.4vw, 31px); letter-spacing: -0.01em;
+    color: var(--text); text-decoration: none;
+  }
+  nav { display: flex; flex-wrap: wrap; gap: 24px; }
+  nav a, .label, .footer-links {
+    font-family: 'Public Sans', sans-serif;
+  }
+  nav a {
+    font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--text); text-decoration: none;
+  }
+  nav a:hover { text-decoration: underline; }
+
+  h1 {
+    margin: 0 0 28px;
+    font-family: 'EB Garamond', Georgia, serif; font-weight: 400;
+    font-size: clamp(38px, 7.6vw, 62px); line-height: 1.08; letter-spacing: -0.005em;
+  }
+  .intro { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px; padding-bottom: 72px; }
+  .intro img {
+    width: 150px; height: 188px; object-fit: cover; object-position: center 30%;
+    display: block; flex: 0 0 auto;
+  }
+  .intro p { flex: 1 1 320px; min-width: 0; margin: 0; color: var(--text-soft); font-size: clamp(18px, 2.4vw, 20px); line-height: 1.55; }
+
+  section { border-top: 1px solid var(--rule); padding: 40px 0 56px; }
+  .label {
+    font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 20px;
+  }
+  section p { margin: 0; font-size: clamp(18px, 2.4vw, 20px); line-height: 1.6; }
+  .then { display: flex; flex-direction: column; gap: 18px; }
+  .note { margin-top: 24px; font-size: 16px; font-style: italic; color: var(--muted); }
+  .note a { color: var(--muted); }
+
+  #contact { padding-bottom: 0; }
+  .contact-line { font-size: clamp(22px, 4vw, 28px); line-height: 1.35; margin-bottom: 16px; }
+  .footer-links { font-size: 14px; color: var(--muted); }
+  .footer-links a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <a class="name" href="#top">Jenn Thom</a>
+    <nav aria-label="Sections">
+      <a href="#now">Now</a>
+      <a href="#then">Then</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <h1>I lead <em>engineering</em> for AI safety research, and build the teams and systems that get it&nbsp;<em>adopted</em>.</h1>
+    <div class="intro">
+      <img src="images/jenn.jpg" alt="Portrait of Jenn Thom" width="150" height="188">
+      <p>Head of Engineering at <a href="https://far.ai">FAR AI</a>. Before that: Code for America, Spotify, Amazon Alexa and IBM Research. Cornell PhD. Based in Greater Boston, and often in Berkeley.</p>
+    </div>
+
+    <section id="now">
+      <h2 class="label">A. Now</h2>
+      <p>At FAR AI, I lead the technical staff across our research teams working on deception, applied white-box methods, pretraining safety, eval awareness and intent alignment. I spend most of my time on hiring, team health and culture, and getting our research into the hands of people who can use it.</p>
+    </section>
+
+    <section id="then">
+      <h2 class="label">B. Then</h2>
+      <div class="then">
+        <p>I started as a research scientist at <a href="https://research.ibm.com">IBM Research</a> after a PhD at <a href="https://infosci.cornell.edu">Cornell</a>. At <a href="https://developer.amazon.com/alexa">Amazon Alexa</a>, I built a crowdsourcing program that supported more than 20 new Echo features in its first year.</p>
+        <p>At <a href="https://research.atspotify.com">Spotify</a>, I worked on voice search research and led the HCI Research Lab. Our prototypes became early versions of products launched in 2021 and 2022, and the team filed 27 patents.</p>
+        <p>At <a href="https://codeforamerica.org">Code for America</a>, I built an insights discipline of UX researchers and data scientists, and helped drive the organization’s strategy for government service delivery.</p>
+      </div>
+      <p class="note">Work covered in Wired, The Atlantic, Fast Company, Popular Science and Ars Technica. Papers on <a href="https://scholar.google.com/citations?user=jVI__lYAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+    </section>
+
+    <section id="contact">
+      <h2 class="label">C. Contact</h2>
+      <p class="contact-line">I’m happy to talk about all aspects of AI&nbsp;safety.</p>
+      <p class="footer-links"><a href="https://www.linkedin.com/in/jennthom/">LinkedIn</a> · <a href="https://x.com/jennthom">X</a> · <a href="https://scholar.google.com/citations?user=jVI__lYAAAAJ&amp;hl=en">Google Scholar</a> · Last updated November 2026</p>
+    </section>
+  </main>
+
+</div>
+</body>
+</html>

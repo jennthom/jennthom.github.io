@@ -6,7 +6,7 @@ Personal site for Jenn: Head of Engineering at FAR AI, Cornell PhD, with past ro
 It is hosted on GitHub Pages. Read this brief before every design or layout change.
 
 ## Direction
-Professional and editorial, not a personal "digital garden." The audience is collaborators, peers in AI safety and research, conference organizers, and recruiters. The voice is warm and confident, with a light touch of personality in the copy and none in decoration.
+Professional and editorial, not a personal "digital garden." The primary audience is candidates FAR AI is hiring; then collaborators, peers in AI safety and research, and conference organizers. The voice is warm and confident, with a light touch of personality in the copy and none in decoration.
 
 ## References (in priority order)
 1. **https://mattrothenberg.com/**: the structural model.
@@ -98,7 +98,8 @@ Career (for the Past work narrative): FAR AI → Code for America → Spotify �
 ## Copy rules
 - Never write or rewrite bio or narrative copy. Use Jenn's text verbatim. If copy is missing, insert `[TODO: copy]` rather than inventing it.
 - Microcopy (nav labels, alt text) should be plain and short.
-- Headline (draft; Jenn may revise): "I lead *engineering* for AI safety research, and build the teams and systems that get it *adopted*." Italic words stay the same color as the rest of the headline (no accent color). Framing: her role in AI safety first, the adoption thesis second.
+- Headline (Jenn's choice): "I build AI safety research teams, and help their work get adopted." No italics, no accent color.
+- The site supports hiring: candidates are a primary reader. The Contact line ends with a link to FAR AI's careers page (https://far.ai/careers), labeled "We’re hiring at FAR AI ↗" and kept on one line.
 - No orphans (a single word alone on the last line). Use `text-wrap: balance` on headings and `text-wrap: pretty` on paragraphs, plus a `&nbsp;` between the last two words of the headline and the contact sentence, as a fallback for browsers that ignore `pretty`. Check at both 375px and 1280px.
 - No email address or mailto link anywhere on the site. Contact is through the LinkedIn and X links.
 - No em dashes in labels or copy. Section labels are styled "A. Now", "B. Then", "C. Contact".

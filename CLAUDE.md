@@ -56,6 +56,9 @@ Career (for the Past work narrative): FAR AI → Code for America → Spotify �
 - One stylesheet, kept under about 300 lines. Use system-light JS, or none at all.
 - Must work with GitHub Pages out of the box (no build step beyond Jekyll).
 
+## Analytics
+- Cloudflare Web Analytics (cookie-free), via the beacon script just before `</body>` in `index.html`. Keep it; don't add other trackers or a cookie banner.
+
 ## Typography (chosen)
 - Headline and name: **EB Garamond** (Google Fonts), weight 400 (name 500), italics for the accent words. Headline about 62px on desktop and 38px on mobile (`clamp(38px, 7.6cqi, 62px)` or a vw equivalent); EB Garamond runs small, so don't go below these sizes.
 - Body: **Literata** (Google Fonts), 18–20px, line-height 1.55–1.6, measure 60–75 characters. Chosen because it stays crisp on the dark background.

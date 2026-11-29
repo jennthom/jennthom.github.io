@@ -78,6 +78,7 @@ Career (for the Past work narrative): FAR AI → Code for America → Spotify �
 ## Layout
 - Content first, in a single column, left-aligned. Start the home page with a one-sentence statement about who Jenn is and what she works on. No hero banner and no CTA button.
 - One page only: a single `index.html`, no subpages. The nav is anchor links to sections on the same page.
+- Exceptions (not content pages): `projects/`, `resume/` and `contact/` hold redirect stubs that forward old Wix URLs to the matching section of the home page; `404.html` is a styled not-found page. Keep them.
 - Sections: Intro (headline + one paragraph) · A Now · B Then · C Contact. No Selected work section.
 - Then (career): a short narrative, one paragraph per era, each with one concrete outcome (e.g. Alexa crowdsourcing program behind 20+ Echo features; Spotify HCI lab, products launched 2021–22, 27 patents filed). Org names are linked text, not logos.
 - No publications list. Link to Google Scholar once, inline (e.g. in About or Contact).
